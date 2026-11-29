@@ -1,0 +1,11 @@
+{
+  "id": "article-builder",
+  "name": "Article Builder",
+  "version": "0.3.0",
+  "icon": "📜",
+  "entry": "index.html",
+  "window": {
+    "width": 1500,
+    "height": 950
+  }
+}

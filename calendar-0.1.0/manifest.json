@@ -1,0 +1,11 @@
+{
+  "id": "calendar",
+  "name": "Calendar",
+  "version": "0.1.0",
+  "icon": "📅",
+  "entry": "index.html",
+  "window": {
+    "width": 1400,
+    "height": 900
+  }
+}

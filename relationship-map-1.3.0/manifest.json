@@ -1,0 +1,7 @@
+{
+  "id": "relationship-map",
+  "name": "Relationship Map",
+  "version": "1.3.0",
+  "icon": "icon.png",
+  "entry": "index.html"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dictionary",
+  "name": "Dictionary",
+  "version": "0.4.2",
+  "icon": "📑",
+  "entry": "index.html",
+  "window": {
+    "width": 1400,
+    "height": 900
+  }
+}

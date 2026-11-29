@@ -1,0 +1,11 @@
+{
+  "id": "article-builder",
+  "name": "Scriptorum",
+  "version": "0.0.0",
+  "icon": "📜",
+  "entry": "index.html",
+  "window": {
+    "width": 1500,
+    "height": 950
+  }
+}

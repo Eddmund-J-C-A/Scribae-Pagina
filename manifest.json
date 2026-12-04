@@ -1,0 +1,8 @@
+{
+  "id": "scriptorium-drive",
+  "name": "Scriptorium Drive",
+  "version": "0.1.0",
+  "icon": "☁️",
+  "entry": "index.html",
+  "window": { "width": 820, "height": 720 }
+}
